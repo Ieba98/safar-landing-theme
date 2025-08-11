@@ -1,0 +1,11 @@
+{
+  "layout": "safar",
+  "sections": {
+    "hero":      { "type": "safar-hero-ai" },
+    "how":       { "type": "safar-how-it-works" },
+    "features":  { "type": "safar-features" },
+    "quotes":    { "type": "safar-testimonials" },
+    "faq":       { "type": "safar-faq" }
+  },
+  "order": ["hero","how","features","quotes","faq"]
+} 

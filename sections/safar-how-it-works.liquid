@@ -1,0 +1,118 @@
+{% comment %}
+SAFAR How it works
+Tabs/steps on the left; iPhone fan deck on the right.
+{% endcomment %}
+<section id="how" class="bg-white text-ink">
+  <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-20">
+    <h3 class="text-3xl sm:text-4xl font-bold mb-10">{{ section.settings.heading }}</h3>
+    <div class="grid lg:grid-cols-2 gap-10 items-center">
+      <div>
+        <div role="tablist" aria-label="How it works steps" class="space-y-4" id="how-steps">
+          {% for block in section.blocks limit: 3 %}
+            <button id="step-{{ forloop.index0 }}" role="tab" aria-selected="{% if forloop.index0 == 0 %}true{% else %}false{% endif %}" aria-controls="panel-{{ forloop.index0 }}" tabindex="{% if forloop.index0 == 0 %}0{% else %}-1{% endif %}" data-idx="{{ forloop.index0 }}" class="w-full text-left rounded-xl ring-1 ring-black/10 p-4 bg-white focus:outline-none focus:ring-2 focus:ring-brand-400" {{ block.shopify_attributes }}>
+              <div class="text-sm font-semibold text-brand-700">{{ block.settings.title }}</div>
+              <p class="text-black/70 mt-1">{{ block.settings.description }}</p>
+            </button>
+          {% endfor %}
+          <p class="sr-only" id="how-instructions">Use Left/Right arrow keys to switch steps. On mobile, swipe left/right.</p>
+        </div>
+      </div>
+      <div>
+        <div id="iphoneDeck" class="iphone-deck" aria-describedby="how-instructions">
+          <article class="iphone-card" data-idx="0" id="panel-0" role="tabpanel" aria-labelledby="step-0">
+            <div class="bezel"></div>
+            <div class="notch"></div>
+            <div class="iphone-screen iphone-ui">
+              <div class="bg-white/95 border-b border-black/10 px-4 py-2 text-center font-semibold">Safar AI</div>
+              <div class="p-3 space-y-2 overflow-auto h-[80%]">
+                <div class="max-w-[80%] rounded-2xl bg-gray-100 px-3 py-2">Plan 7 days in Morocco for food + culture.</div>
+                <div class="max-w-[80%] ml-auto rounded-2xl bg-brand-100 text-ink px-3 py-2">Got it! Marrakech, Atlas, Essaouira. Budget?</div>
+                <div class="max-w-[72%] rounded-2xl bg-gray-100 px-3 py-2">€1200, mid‑range riads, some hikes.</div>
+                <div class="max-w-[85%] ml-auto rounded-2xl bg-brand-100 px-3 py-2">Perfect. Drafting a 7‑day route with riads & food spots…</div>
+              </div>
+              <div class="absolute bottom-0 inset-x-0 p-2 bg-white/95 border-t border-black/10">
+                <div class="flex items-center gap-2">
+                  <div class="flex-1 rounded-xl bg-gray-100 px-3 py-2 text-black/60">Ask Safar…</div>
+                  <div class="grid place-items-center size-8 rounded-xl bg-brand-500 text-white">↵</div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="iphone-card" data-idx="1" id="panel-1" role="tabpanel" aria-labelledby="step-1" aria-hidden="true">
+            <div class="bezel"></div>
+            <div class="notch"></div>
+            <div class="iphone-screen iphone-ui">
+              <div class="bg-white/95 border-b border-black/10 px-4 py-2 text-center font-semibold">7‑Day Itinerary</div>
+              <ul class="divide-y divide-black/5">
+                <li class="px-4 py-3"><div class="font-medium">Day 1 – Marrakech</div><div class="text-xs text-black/60">Jemaa el‑Fnaa, food tour</div></li>
+                <li class="px-4 py-3"><div class="font-medium">Day 2 – Atlas Mountains</div><div class="text-xs text-black/60">Imlil hike, Berber lunch</div></li>
+                <li class="px-4 py-3"><div class="font-medium">Day 3 – Ouarzazate</div><div class="text-xs text-black/60">Aït Benhaddou route</div></li>
+                <li class="px-4 py-3"><div class="font-medium">Day 4 – Desert Camp</div><div class="text-xs text-black/60">Camel sunset, campfire</div></li>
+                <li class="px-4 py-3"><div class="font-medium">Day 5 – Dades</div><div class="text-xs text-black/60">Gorges drive, viewpoints</div></li>
+                <li class="px-4 py-3"><div class="font-medium">Day 6 – Essaouira</div><div class="text-xs text-black/60">Sea walls, medina stroll</div></li>
+                <li class="px-4 py-3"><div class="font-medium">Day 7 – Marrakech</div><div class="text-xs text-black/60">Hammam & farewell dinner</div></li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="iphone-card" data-idx="2" id="panel-2" role="tabpanel" aria-labelledby="step-2" aria-hidden="true">
+            <div class="bezel"></div>
+            <div class="notch"></div>
+            <div class="iphone-screen iphone-ui">
+              <div class="bg-white/95 border-b border-black/10 px-4 py-2 text-center font-semibold">Share Trip</div>
+              <div class="p-4 space-y-4">
+                <div class="flex -space-x-2 items-center">
+                  <img loading="lazy" class="size-8 rounded-full ring-2 ring-white" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=80&auto=format&fit=crop" alt="Sofia"/>
+                  <img loading="lazy" class="size-8 rounded-full ring-2 ring-white" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=80&auto=format&fit=crop" alt="Youssef"/>
+                  <img loading="lazy" class="size-8 rounded-full ring-2 ring-white" src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=80&auto=format&fit=crop" alt="Chris"/>
+                  <span class="text-xs text-black/60 pl-3">+ 4 more</span>
+                </div>
+                <div class="rounded-xl bg-gray-50 p-3 ring-1 ring-black/10">
+                  <div class="text-sm font-medium">Permissions</div>
+                  <div class="mt-2 space-y-2 text-sm text-black/70">
+                    <label class="flex items-center gap-2"><input type="checkbox" checked class="accent-brand-600"> Can edit itinerary</label>
+                    <label class="flex items-center gap-2"><input type="checkbox" class="accent-brand-600"> Can view only</label>
+                  </div>
+                </div>
+                <button class="inline-flex items-center justify-center w-full rounded-lg bg-brand-500 text-white py-2 shadow-soft">Invite friends</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "SAFAR how it works",
+  "tag": "section",
+  "class": "safar-how",
+  "settings": [
+    {"type":"text","id":"heading","label":"Section heading","default":"How it works"}
+  ],
+  "blocks": [
+    {
+      "type": "step",
+      "name": "Step",
+      "settings": [
+        { "type": "text", "id": "title", "label": "Title", "default": "Step title" },
+        { "type": "textarea", "id": "description", "label": "Description" }
+      ]
+    }
+  ],
+  "max_blocks": 6,
+  "presets": [
+    {
+      "name": "SAFAR how it works",
+      "blocks": [
+        {"type":"step"},
+        {"type":"step"},
+        {"type":"step"}
+      ]
+    }
+  ]
+}
+{% endschema %} 
