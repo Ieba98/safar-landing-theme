@@ -1,11 +1,103 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "layout": "safar",
   "sections": {
-    "hero":      { "type": "safar-hero-ai" },
-    "how":       { "type": "safar-how-it-works" },
-    "features":  { "type": "safar-features" },
-    "quotes":    { "type": "safar-testimonials" },
-    "faq":       { "type": "safar-faq" }
+    "hero": {
+      "type": "safar-hero-ai",
+      "settings": {
+        "brand_name": "SAFAR",
+        "link_how_label": "How it Works",
+        "link_features_label": "Features",
+        "link_planner_label": "AI Planner",
+        "link_testimonials_label": "Testimonials",
+        "link_faq_label": "FAQ",
+        "pill_text": "Beta access",
+        "hero_heading": "Your Dream Trip,",
+        "hero_highlight": "Built by AI",
+        "hero_subtext": "Plan, personalize and book a full Morocco adventure with one prompt. Export to your phone and explore offline.",
+        "app_store_label": "App Store",
+        "app_store_link": "",
+        "play_store_label": "Google Play",
+        "play_store_link": "",
+        "waitlist_label": "Join the waitlist",
+        "waitlist_link": "",
+        "waitlist_note": "More than 500 people on the waitlist",
+        "hero_image_lg": "",
+        "hero_image_sm": "",
+        "hero_image_alt": "Golden Sahara dunes at sunrise in Morocco",
+        "phone_image": "",
+        "phone_image_alt": "App screen",
+        "phone_badge_text": "AI Plans. You Explore.",
+        "phone_cta_label": "Open"
+      }
+    },
+    "how": {
+      "type": "safar-how-it-works",
+      "blocks": {
+        "step_334XgK": {
+          "type": "step",
+          "settings": {
+            "title": "Step 1 – Ask Safar AI",
+            "description": "Tell us your dates, budget and vibe (foodie? hiking? riads?). Safar builds a base plan."
+          }
+        },
+        "step_eXV4xy": {
+          "type": "step",
+          "settings": {
+            "title": "Step 2 – Get your itinerary",
+            "description": "Receive a day-by-day plan with routes, photo spots and booking links you can tweak."
+          }
+        },
+        "step_aFGeLD": {
+          "type": "step",
+          "settings": {
+            "title": "Step 3 – Personalize & Share",
+            "description": "Drag & drop to adjust, invite friends, and export to your phone for offline use."
+          }
+        }
+      },
+      "block_order": [
+        "step_334XgK",
+        "step_eXV4xy",
+        "step_aFGeLD"
+      ],
+      "settings": {
+        "heading": "How it works"
+      }
+    },
+    "features": {
+      "type": "safar-features",
+      "settings": {
+        "main_title": "Find Unique Spots",
+        "main_text": "Explore curated restaurants, riads, hikes and experiences across Morocco.",
+        "main_image": "",
+        "main_image_alt": "Sahara desert with camels"
+      }
+    },
+    "quotes": {
+      "type": "safar-testimonials",
+      "settings": {}
+    },
+    "faq": {
+      "type": "safar-faq",
+      "settings": {
+        "heading": "FAQ"
+      }
+    }
   },
-  "order": ["hero","how","features","quotes","faq"]
-} 
+  "order": [
+    "hero",
+    "how",
+    "features",
+    "quotes",
+    "faq"
+  ]
+}
