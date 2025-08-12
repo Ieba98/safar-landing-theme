@@ -69,7 +69,12 @@ Includes sticky header/navigation and hero with phone mockup and background imag
           <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M12 3v18M3 12h18" opacity=".3"></path><path d="M16.5 7.5l-2.75 6.25L7.5 16.5l6.25-2.75L16.5 7.5z" stroke-width="1.25"></path></svg>
           {{ section.settings.pill_text }}
         </span>
-        <h1 class="text-3xl sm:text-5xl font-bold leading-tight">{{ section.settings.hero_heading | escape }} <span class="text-brand-700">{{ section.settings.hero_highlight | escape }}</span> in Seconds</h1>
+        <h1 class="text-3xl sm:text-5xl font-bold leading-tight">
+  {{ section.settings.hero_heading }}
+  <span class="text-brand-700">{{ section.settings.hero_highlight }}</span>
+  {{ section.settings.hero_suffix }}
+</h1>
+
         <p class="mt-4 text-lg text-black/70 max-w-xl">{{ section.settings.hero_subtext }}</p>
         <div class="mt-6 flex flex-wrap items-center gap-3">
           {% if section.settings.app_store_link != blank %}
@@ -118,8 +123,9 @@ Includes sticky header/navigation and hero with phone mockup and background imag
     {"type":"text","id":"link_faq_label","label":"Nav: FAQ label","default":"FAQ"},
 
     {"type":"text","id":"pill_text","label":"Pill text","default":"Beta access"},
-    {"type":"text","id":"hero_heading","label":"Hero heading prefix","default":"Your Dream Trip,"},
+    {"type":"text","id":"hero_heading","label":"Hero heading prefix","default":"Your Dream Trip, "},
     {"type":"text","id":"hero_highlight","label":"Hero heading highlight","default":"Built by AI"},
+    { "type":"text","id":"hero_suffix","label":"Hero heading suffix","default":" in Seconds" },
     {"type":"text","id":"hero_subtext","label":"Hero subtext","default":"Plan, personalize and book a full Morocco adventure with one prompt. Export to your phone and explore offline."},
 
     {"type":"text","id":"app_store_label","label":"App Store label","default":"App Store"},
